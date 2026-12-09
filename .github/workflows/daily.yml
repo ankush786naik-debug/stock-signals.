@@ -1,8 +1,6 @@
 name: Daily stock signals
 
 on:
-  schedule:
-    - cron: "30 11 * * 1-5"
   workflow_dispatch:
 
 jobs:
